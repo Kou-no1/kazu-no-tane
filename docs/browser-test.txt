@@ -1,0 +1,9 @@
+15 mode interaction flows passed at 390px
+retry, hint, reroll, keyboard and speech UI passed
+profile separation and settings passed
+320px: home, parent and 15 modes no horizontal overflow
+360px: home, parent and 15 modes no horizontal overflow
+390px: home, parent and 15 modes no horizontal overflow
+430px: home, parent and 15 modes no horizontal overflow
+768px: home, parent and 15 modes no horizontal overflow
+1200px: home, parent and 15 modes no horizontal overflow

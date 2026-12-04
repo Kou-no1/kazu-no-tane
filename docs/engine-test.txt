@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: 2個の全36通り
+ok 1 - 2個の全36通り
+  ---
+  duration_ms: 1.496949
+  type: 'test'
+  ...
+# Subtest: 7の補数全6通りと5・10の出題制約
+ok 2 - 7の補数全6通りと5・10の出題制約
+  ---
+  duration_ms: 16.205371
+  type: 'test'
+  ...
+# Subtest: 3個のサイコロ全216通り、合計12の全25解
+ok 3 - 3個のサイコロ全216通り、合計12の全25解
+  ---
+  duration_ms: 6.104161
+  type: 'test'
+  ...
+# Subtest: 保存、プロフィール分離、復元、破損・競合・保存拒否
+ok 4 - 保存、プロフィール分離、復元、破損・競合・保存拒否
+  ---
+  duration_ms: 2.957162
+  type: 'test'
+  ...
+# Subtest: 全15遊びの生成・正解選択肢・境界、各2000 seed
+ok 5 - 全15遊びの生成・正解選択肢・境界、各2000 seed
+  ---
+  duration_ms: 51.433539
+  type: 'test'
+  ...
+# Subtest: 同じseed・設定で問題を再現
+ok 6 - 同じseed・設定で問題を再現
+  ---
+  duration_ms: 1.114501
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 132.4613
