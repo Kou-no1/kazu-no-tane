@@ -1,0 +1,11 @@
+320px: 15 modes, active target geometry + primary CTA
+360px: 15 modes, active target geometry + primary CTA
+390px: 15 modes, active target geometry + primary CTA
+430px: 15 modes, active target geometry + primary CTA
+669px: 15 modes, active target geometry + primary CTA
+768px: 15 modes, active target geometry + primary CTA
+1200px: 15 modes, active target geometry + primary CTA
+105 screen/mode combinations passed
+mixed 3-round session, skips, result and same-settings replay passed
+20 consecutive free-play rounds via buttons passed
+independent dice, count reset, settings persistence, keyboard continuation passed
