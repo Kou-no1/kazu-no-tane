@@ -1,0 +1,23 @@
+# かずのたね v1.0.0｜まなびのめばえ 01
+
+就学前3〜6歳ごろの親子向けの数の土台。森のこぐまと具体物を数えたり、親子でサイコロを振ったりします。無料・会員登録なし・広告なし・外部依存なし。発達や就学準備の診断は行いません。
+
+## 起動
+
+- ZIPを展開し、`index.html` をブラウザーで開く（端末保存はブラウザー依存、PWAは不可）。
+- 開発・PWA確認：Node.js 22 と Python 3 を使い `npm test`、`npm run serve`。ブラウザーで `http://localhost:8000/` を開く。依存パッケージのインストール・ビルドは不要。
+- 別添の単一HTMLプレビューは画像、CSS、JSを埋め込んだ体験用。PWAの確認には展開済みの本体を使う。
+- `docs/catalog.json` は統合ポータル向けカタログ。`docs/HANDOFF.md` は実装・検証・残課題、`docs/DATA.md` は連携契約。
+
+## ファイル構成
+
+- `index.html`, `style.css`, `app.js`：画面と操作。イベント委譲、DOMレンダリング。
+- `engine.js`：問題生成と正解判定。数の正解はプログラムで決める。
+- `storage.js`：端末内保存、複数プロフィール、復元、連携JSON。
+- `assets/`：独自SVG・アイコンPNG。
+- `manifest.webmanifest`, `sw.js`：相対パス・アプリ限定キャッシュ。
+- `tests/engine.test.cjs`：Node標準テスト。`tests/browser_test.py`：Chromium DOM検査（Python Playwrightが必要。今回の環境はHTTP/fileのナビゲーション制限のためインライン素材とモック保存で検証）。
+
+## 配信前
+
+候補URLは `https://manabitane.jp/kazu-no-tane/`（未公開・未確認）。リポジトリ候補 `kazu-no-tane`。所有者・公開方式を承認後に確認。GitHub Pages等の静的配信でルートファイルを配置。相対パスのmanifest、scope、SWを実際の公開URLで検査する。公開前に端末音声・PWA更新/オフライン・実機タッチ・操作導線の受入確認、運営者・問い合わせ・プライバシー・兼業許可等を確認。無断push・本番変更はしていない。
